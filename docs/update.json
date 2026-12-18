@@ -1,0 +1,12 @@
+{
+    "tag_name":  "v1.3.6",
+    "name":  "PTHK Karaoke 1.3.6",
+    "body":  "PTHK Karaoke 1.3.6\n\n- โปรแกรมตรวจหาเวอร์ชันใหม่ทุกครั้งที่เปิด ดาวน์โหลดให้เอง และติดตั้งเองตอนไม่มีเพลงลูกค้าและคิวว่าง (เลื่อนออกไปได้)\n- ถ้าเชื่อมต่อเซิร์ฟเวอร์อัปเดตไม่ได้ จะแจ้งตรง ๆ แทนการบอกว่าใช้เวอร์ชันล่าสุดแล้ว\n- มิกเซอร์: Solo / Mute มีผลกับเครื่องดนตรีที่เล่นผ่าน VSTi ด้วย และไม่จำ Solo ค้างข้ามการเปิดโปรแกรม\n\nSHA256: ba6e4f7212d8003800beb5dd918df365c6bdcdcd7b2e4c365e630ec53581a741\n",
+    "assets":  [
+                   {
+                       "name":  "PTHK-Karaoke-1.3.6-x64-setup.exe",
+                       "size":  135176930,
+                       "browser_download_url":  "https://github.com/patuenghugkaew-creator/PTHK-Karaoke/releases/download/v1.3.6/PTHK-Karaoke-1.3.6-x64-setup.exe"
+                   }
+               ]
+}
